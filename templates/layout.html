@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  {{metadata}}
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./"{{current_home}}>Michael Fernandez</a>
+      <nav aria-label="Main navigation">
+        <a href="./#teaching">Teaching</a>
+        <a href="./#research">Research</a>
+        <a href="./publications.html"{{current_publications}}>Publications</a>
+        <a href="./#talks">Talks &amp; press</a>
+        <a class="nav-cv" href="./cv.html"{{current_cv}}>CV</a>
+      </nav>
+    </div>
+  </header>
+  {{content}}
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Michael Fernandez</span>
+      <a href="mailto:mfernan@media.mit.edu">mfernan@media.mit.edu</a>
+      <a href="https://www.linkedin.com/in/mikey-fernandez2/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=qFChBkcAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/mikey-fernandez2">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walking the Manifold | Michael Fernandez</title>
+  <meta name="description" content="An MIT 6.7960 course project by Michael Fernandez and Jessica Rosendorf on using motion capture to model how people walk with a below-knee prosthesis.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Walking the Manifold | Michael Fernandez">
+  <meta property="og:description" content="An MIT 6.7960 course project by Michael Fernandez and Jessica Rosendorf on using motion capture to model how people walk with a below-knee prosthesis.">
+  <link rel="canonical" href="https://mikey-fernandez2.github.io/walking-the-manifold.html">
+  <meta property="og:url" content="https://mikey-fernandez2.github.io/walking-the-manifold.html">
+  <meta property="og:image" content="https://mikey-fernandez2.github.io/assets/michael-fernandez.webp">
+
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./">Michael Fernandez</a>
+      <nav aria-label="Main navigation">
+        <a href="./#teaching">Teaching</a>
+        <a href="./#research">Research</a>
+        <a href="./publications.html">Publications</a>
+        <a href="./#talks">Talks &amp; press</a>
+        <a class="nav-cv" href="./cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap interior project" id="main">
+  <header class="page-heading">
+    <a class="back-link" href="./#research"><span aria-hidden="true">←</span> Research &amp; projects</a>
+    <h1>Walking the Manifold</h1>
+    <p class="project-lead">If we give a model two recorded strides, what kind of stride does it generate in between?</p>
+    <p class="item-meta">Michael Fernandez and Jessica Rosendorf<br>MIT 6.7960 Deep Learning course project · Fall 2025</p>
+  </header>
+
+  <section class="project-section" aria-labelledby="gait-demo">
+    <h2 id="gait-demo">A stride between two recordings</h2>
+    <div class="gait-demo-layout">
+      <div>
+        <p>Motion capture tracks markers on the body through a full stride. Each model learned to summarize those paths with a short list of numbers. We blended the summaries from two recorded strides and used the model to turn that blend back into motion.</p>
+        <p>Red shows the markers from one of the recorded strides, labeled x1. Blue shows what the Transformer model generated halfway between the two recordings.</p>
+      </div>
+      <figure class="gait-demo">
+        <video controls playsinline preload="none" width="530" height="500" poster="./assets/gait-interpolation-poster.webp" aria-label="Recorded motion capture markers compared with a generated stride">
+          <source src="./assets/gait-interpolation.mp4" type="video/mp4">
+          <a href="./assets/gait-interpolation.mp4">Download the gait comparison video</a>.
+        </video>
+        <figcaption>One stride, played slowly so you can follow the markers.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="project-section" aria-labelledby="gait-results">
+    <h2 id="gait-results">What we found</h2>
+    <p>We compared three models trained on treadmill recordings from seven people with below-knee amputations. The convolutional model grouped strides most clearly by walking condition, such as level versus uphill walking. In the blending test, the Transformer produced the smoothest changes in error. The recurrent model’s error varied more from one pair of strides to the next.</p>
+    <details class="project-details">
+      <summary>See the method and interpolation results</summary>
+      <p>All three models were conditional variational autoencoders, or cVAEs. Each learned a compact representation of a stride. We resampled strides to 100 time points and gave the decoder the original stride duration so it could account for timing when generating the motion.</p>
+      <p>To test interpolation, we generated strides at several points between the representations of each pair. We measured how far the generated markers were from the markers in each original recording using mean squared error.</p>
+      <figure>
+        <img src="./assets/gait-interpolation-error.webp" alt="Two plots of normalized mean squared error across interpolation weights. The Transformer and convolutional curves fall smoothly toward the midpoint in the combined-error plot. The recurrent model’s error stays higher and varies more." loading="lazy">
+        <figcaption>Average normalized error across pairs of recorded strides. The left panel shows the error relative to each of the two recordings. The right panel adds those errors. Shaded bands show standard error.</figcaption>
+      </figure>
+    </details>
+    <p>The roughly 20,000 strides came from seven people. We’d need data from more people to see how well the models generalize. A generated stride can also break basic physical rules, for example by sliding a foot along the ground while it’s planted.</p>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Michael Fernandez</span>
+      <a href="mailto:mfernan@media.mit.edu">mfernan@media.mit.edu</a>
+      <a href="https://www.linkedin.com/in/mikey-fernandez2/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=qFChBkcAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/mikey-fernandez2">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

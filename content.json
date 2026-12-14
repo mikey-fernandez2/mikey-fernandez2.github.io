@@ -1,0 +1,157 @@
+{
+  "site_url": "https://mikey-fernandez2.github.io",
+  "publications": [
+    {
+      "id": "cutaneous-finger-sensations",
+      "type": "Journal articles",
+      "year": 2026,
+      "title": "A Transradial Amputation Procedure to Restore Cutaneous Finger Sensations",
+      "authors": "Michael F. Fernandez, Mohini L. Lutchman, Yibin B. Zhang, Christopher C. Shallal, Matthew J. Carty, and Hugh M. Herr",
+      "venue": "Plastic and Reconstructive Surgery – Global Open, 14(11), e8267",
+      "description": "We designed a surgical interface that could link the effort of grasping to the feeling of touch at the fingertips. In a cadaver study, we tested where the interface could fit after below-elbow amputation and identified muscles that could activate it. Testing what someone can feel through the interface would require a study with participants.",
+      "concepts": ["Grasp effort", "Muscle-driven interface", "Intended fingertip feedback"],
+      "links": {"Full text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766571/", "DOI": "https://doi.org/10.1097/GOX.0000000000008267"},
+      "featured": true
+    },
+    {
+      "id": "upper-extremity-ami",
+      "type": "Journal articles",
+      "year": 2026,
+      "title": "Human Implementation of Upper-Extremity Amputation Incorporating Agonist-Antagonist Myoneural Interface (AMI) Construction",
+      "authors": "Matthew J. Carty, Michael Fernandez, Corey L. Sullivan, Rachael Chiao, Lori Berger, Tawnee L. Sparling, Jason M. Souza, Benjamin K. Potter, Luis Beltran, and Hugh M. Herr",
+      "venue": "Plastic and Reconstructive Surgery, 157(6), 874e–886e",
+      "note": "Published online in December 2025.",
+      "description": "An agonist-antagonist myoneural interface connects two muscles so that when one contracts, the other stretches, as opposing muscles do at a joint. That stretch can carry information about motion and position back to the nervous system. The clinical team reported on seven operations that incorporated these muscle pairs during above- or below-elbow amputation.",
+      "concepts": ["Muscle contraction", "Stretch in the opposing muscle", "Feedback about motion and position"],
+      "links": {"Full text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13200881/", "DOI": "https://doi.org/10.1097/PRS.0000000000012642"},
+      "featured": true
+    },
+    {
+      "id": "adaptive-online-learning",
+      "type": "Journal articles",
+      "year": 2025,
+      "title": "Biophysical Models With Adaptive Online Learning for Direct Neural Control of Prostheses",
+      "authors": "Joris Gentinetta, Michael F. Fernandez, Junqing Qiao, Maria Ramos Gonzalez, and Hugh M. Herr",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering, 33, 3201–3211",
+      "note": "Gentinetta and Fernandez contributed equally.",
+      "description": "We combined a model of how muscles produce movement with a neural network that adapts as it receives new data. In tests with eight people without amputation and two with below-elbow amputation, the combined model estimated motion at multiple joints more accurately than either model on its own.",
+      "concepts": ["Electrical signals from muscles", "Muscle model and neural network", "Estimated joint motion"],
+      "links": {"Full text via IEEE": "https://doi.org/10.1109/TNSRE.2025.3599114"},
+      "featured": true
+    },
+    {
+      "id": "fmri-scan-length",
+      "type": "Journal articles",
+      "year": 2025,
+      "title": "Practical Scan-Length Considerations for Mapping Upper Limb Movements to the Somatosensory/Motor Cortex at 7T: A Pilot Study",
+      "authors": "D. Rangaprakash, Olivia E. Rowe, Hyungeun Song, Samantha Gutierrez-Arango, Julianna Gerold, Erica A. Israel, Michael F. Fernandez, Matthew J. Carty, Hugh M. Herr, and Robert L. Barry",
+      "venue": "NeuroImage: Reports, 5(1), 100240",
+      "description": "We used a 7-tesla functional MRI scanner to measure brain activity as a participant made eight different movements of the fingers, wrist, and elbow. In this pilot study, the gains from extra scan time tapered off. Movements that produced weaker signals tended to need more repetitions.",
+      "concepts": ["Eight hand and arm movements", "7-tesla functional MRI", "Maps of brain activity"],
+      "links": {"Full text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12172825/", "DOI": "https://doi.org/10.1016/j.ynirp.2025.100240"}
+    },
+    {
+      "id": "phd-dissertation",
+      "type": "Theses",
+      "year": 2026,
+      "title": "Neural Interfaces Preserve Sensorimotor Dynamics and Promote Functional Limb Restoration Following Transradial Amputation",
+      "authors": "Michael F. Fernandez",
+      "venue": "PhD dissertation, Massachusetts Institute of Technology",
+      "description": "I studied ways to preserve the signals people use to move and feel after below-elbow amputation. In a pilot study, participants with paired-muscle interfaces moved more blocks with a prosthetic hand than the comparison group. I also used ultrasound and brain imaging to look at what changed in the muscles and brain.",
+      "links": {"Full text (PDF)": "./assets/michael-fernandez-dissertation.pdf"}
+    },
+    {
+      "id": "masters-thesis",
+      "type": "Theses",
+      "year": 2022,
+      "title": "A Virtual Muscle Model of the Arm for EMG-Driven Control of Prostheses",
+      "authors": "Michael F. Fernandez",
+      "venue": "SM thesis, Massachusetts Institute of Technology",
+      "description": "I built a model that estimates intended movement from the electrical activity of muscles that remain after amputation. In one case study, the model’s estimates followed the reference movements more closely for the elbow and fingers than for the thumb.",
+      "links": {"Full text via MIT": "https://dspace.mit.edu/entities/publication/879c257e-a583-43d1-be16-dc89ad4c18c0"}
+    },
+    {
+      "id": "reference-frame-patent",
+      "type": "Patent",
+      "year": 2026,
+      "title": "Reference Frame Adaptable Mount and Methods",
+      "authors": "Jerald Redmond, Stanley T. Palmatier, Celine Lee, Dominique E. Petach, Cameron A. Pitts, and Michael F. Fernandez",
+      "venue": "U.S. Patent 12,648,830",
+      "note": "Issued June 9, 2026.",
+      "description": "An adjustable mount for the reference frame a navigation system uses to track the patient during image-guided spine surgery.",
+      "links": {"Granted patent": "https://patents.google.com/patent/US12648830B2/en", "Application publication": "https://patents.google.com/patent/US20220265365A1/en"}
+    },
+    {
+      "id": "spinal-surgery-capstone",
+      "type": "Capstone",
+      "year": 2020,
+      "title": "Improved Patient Reference Frame for Image Guided Spinal Surgery",
+      "authors": "Michael Fernandez, C. Lee, D. Petach, C. Pitts, D. Delgado, and J. Redmond",
+      "venue": "Carnegie Mellon University, senior design capstone",
+      "description": "In image-guided spine surgery, the navigation system has to keep the patient’s anatomy aligned with their scan. For our Carnegie Mellon capstone with Medtronic, we designed an adjustable mount so the reference frame could be repositioned while preserving that alignment.",
+      "links": {"Google Scholar record": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qFChBkcAAAAJ&citation_for_view=qFChBkcAAAAJ:d1gkVwhDpl0C"}
+    }
+  ],
+  "talks": [
+    {"title": "Integrating Anatomy Education into Interdisciplinary Collaborations is Critical for Driving Biomedical Innovation", "where": "Harvard Medical Education Day, Harvard Medical School, poster", "date": "December 2026"},
+    {"title": "Agonist-Antagonist Muscle Dynamics Improve Prosthetic Control following Transradial Amputation", "where": "Global Collaborative Congress on Osseointegration", "date": "November 2026", "featured": true},
+    {"title": "Designing Neural Interfaces for Bionic Limb Reconstruction", "where": "XVII Symposium on Bioengineering, Porto", "date": "April 2026", "featured": true},
+    {"title": "Cyborg Design: Toward Functional Limb Restoration with Neural Interfaces", "where": "MIT Media Lab Immersion, Tokyo and Bangkok", "date": "December 2025"},
+    {"title": "Neural Control of Upper Extremity Prostheses", "where": "MIT 2.004 Dynamics and Control II, guest lecture", "date": "May 2025"},
+    {"title": "Learning Biophysical Models for Neural Control of Prosthetic Arms", "where": "McGovern Institute for Brain Research Annual Retreat, poster", "date": "June 2024"},
+    {"title": "Clinical Insights of Reinventing Amputations", "where": "ISPO Deutschland Congress, Hanover", "date": "May 2023"}
+  ],
+  "press": [
+    {"title": "Neural Hand Prosthesis Control Test", "where": "Tech Briefs", "date": "January 2024", "url": "https://www.techbriefs.com/component/content/article/49926-neural-hand-prosthesis-control-test"},
+    {"title": "Video Friday: Robot, Make Me Coffee", "where": "IEEE Spectrum", "date": "January 2024", "url": "https://spectrum.ieee.org/video-friday-robot-make-me-coffee", "description": "This roundup also features the clip of Dave Burke cutting paper with a prosthetic hand."},
+    {"title": "Mark Rober Sparks “Playful Anarchy” at MIT", "where": "MIT Morningside Academy for Design", "date": "September 2023", "url": "https://project-manus.mit.edu/the-latest/2023/09/13/mark-rober-sparks-playful-anarchy-in-the-mit-design-community.html", "description": "I demonstrated a prosthetic hand during Rober’s visit to the Media Lab."},
+    {"title": "A new approach to amputation", "where": "The Boston Globe, via MIT Media Lab", "date": "March 2022", "url": "https://www.media.mit.edu/articles/he-lost-his-arm-in-an-accident-a-new-surgery-and-a-bionic-prosthetic-are-giving-him-back-unprecedented-control/", "description": "Coverage of Hugh Herr and the team’s collaboration on a new amputation procedure."}
+  ],
+  "cv": {
+    "Appointments & research experience": [
+      {"title": "Postdoctoral Associate", "where": "MIT Media Lab, Biomechatronics Group", "date": "2026–present", "description": "Study how measurements of muscle movement and activity can help control prostheses and wearable robots."},
+      {"title": "Graduate Research Assistant", "where": "MIT Media Lab, Biomechatronics Group", "date": "2020–2026", "description": "Built muscle models and controllers for upper-limb prostheses. Studied surgical approaches for preserving sensation and used functional MRI to investigate how the brain represents movement after amputation."},
+      {"title": "Undergraduate Research Assistant", "where": "Carnegie Mellon Biorobotics Lab", "date": "2019–2020", "description": "Developed software to plan and control the movements of a six-legged robot. Using position and velocity feedback, reduced straight-line position error from 20% to under 2%."},
+      {"title": "Undergraduate Research Assistant", "where": "Carnegie Mellon Experimental Biomechatronics Lab", "date": "2018", "description": "Compared powered ankle exoskeleton controllers using human-in-the-loop optimization, which tunes assistance using measurements from the wearer."}
+    ],
+    "Education": [
+      {"title": "PhD in Mechanical Engineering", "where": "Massachusetts Institute of Technology", "date": "May 2026", "description": "Advisor: Hugh M. Herr. Dissertation: Neural Interfaces Preserve Sensorimotor Dynamics and Promote Functional Limb Restoration Following Transradial Amputation."},
+      {"title": "SM in Mechanical Engineering", "where": "Massachusetts Institute of Technology", "date": "May 2022", "description": "Thesis: A Virtual Muscle Model of the Arm for EMG-Driven Control of Prostheses."},
+      {"title": "BS in Mechanical Engineering and Biomedical Engineering", "where": "Carnegie Mellon University", "date": "May 2020", "description": "University Honors. Minors in Robotics and Business Administration."}
+    ],
+    "Teaching": [
+      {"title": "Adjunct Professor of Engineering", "where": "Boston College", "date": "Fall 2026", "description": "Instructor of record for ENGR 4230, Biomechanics. Led lectures and labs on how tissues respond to load and how those measurements inform prosthetic design. Developed lab materials, problem sets, exams, and journal-club activities."},
+      {"title": "Independent Activities Period Course Developer and Instructor", "where": "MIT Office of Experiential Learning", "date": "January 2023", "description": "Co-developed Noise, Perception, and Learning: Applications in AI Art and taught sessions on human–machine interfaces and how people and machines perceive the world."},
+      {"title": "Graduate Teaching Assistant", "where": "MIT Mechanical Engineering", "date": "2021–2023", "description": "Taught and mentored more than 100 undergraduates across four semesters of 2.086 Numerical Computation for Mechanical Engineers and 2.004 Dynamics and Control II. Served as an assistant instructor in the 2.004 lab and wrote assignments and practice exams."},
+      {"title": "Entrepreneurship Teaching Assistant", "where": "Caribbean Science Foundation, Student Program for Innovation in Science and Engineering (SPISE)", "date": "July 2021", "description": "Coached 20 Caribbean high school students as they developed business plans and prepared pitches for program directors and invited business leaders."}
+    ],
+    "Engineering projects": [
+      {"title": "Neural control of an upper-limb prosthesis with proprioceptive feedback", "where": "MIT", "date": "2020–2026"},
+      {"title": "Walking the Manifold: Probing Latent Representations of Amputee Gait with cVAEs", "where": "MIT 6.7960 Deep Learning course project with Jessica Rosendorf", "date": "Fall 2025", "url": "./walking-the-manifold.html"},
+      {"title": "Transradial amputation and sensory feedback", "where": "MIT", "date": "2022–2026"},
+      {"title": "Phantom-limb representation following transradial amputation", "where": "MIT", "date": "2022–2026"},
+      {"title": "Adaptable patient reference frame for image-guided spinal surgery", "where": "Carnegie Mellon University, senior design project with Medtronic", "date": "2019–2020", "url": "./publications.html#spinal-surgery-capstone"}
+    ],
+    "Honors & fellowships": [
+      {"title": "K. Lisa Yang Integrative Computational Neuroscience Center Fellow", "date": "2025–2026"},
+      {"title": "Takeda Fellow", "date": "2024–2025"},
+      {"title": "SAE Doctoral Engineering Scholarship", "date": "2024–2025"},
+      {"title": "Hispanic Scholarship Fund Scholar", "date": "2024–2026"},
+      {"title": "Friends of the McGovern Institute Student Fellow", "date": "2023–2024"},
+      {"title": "MIT Lemelson Minority Engineering Presidential Fellow", "date": "2020–2023"},
+      {"title": "Carnegie Mellon Mechanical Engineering Bennett Award", "date": "2020"},
+      {"title": "Carnegie Mellon Andrew Carnegie Society Scholar", "date": "2019"},
+      {"title": "Carnegie Mellon Summer Undergraduate Research Fellowship", "date": "2018"},
+      {"title": "Carnegie Mellon Charpie Scholar", "date": "2016–2020"}
+    ],
+    "Service & leadership": [
+      {"title": "Tech Tutor and Co-lead", "where": "MIT Media Lab Tech Tutors", "date": "2020–2021", "description": "Tutored local elementary and middle school students during remote learning, taught Scratch, and helped lead a team of undergraduate tutors."},
+      {"title": "Chapter President and Warden", "where": "Phi Delta Theta, Carnegie Mellon", "date": "2018–2019"},
+      {"title": "Highland Ambassador", "where": "Carnegie Mellon Alumni Association", "date": "2018–2020"}
+    ],
+    "Technical skills": [
+      {"title": "Software", "description": "Python, PyTorch, C/C++, MATLAB, and LaTeX."},
+      {"title": "Hardware and prototyping", "description": "Embedded systems, rapid prototyping, system integration, CAD, and machine-shop fabrication."}
+    ]
+  }
+}
