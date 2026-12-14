@@ -13,6 +13,7 @@ Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/). The pages are already bui
 ## Make an update
 
 - Edit `content.json` for publications, talks, press, and CV entries. The homepage, publications page, and CV draw on the same entries for papers and talks. Set a publication’s `featured` field to `true` to show it on the homepage.
+- Link to the official full text when it is publicly available. For each thesis, put that link first in its `links` entry in `content.json`. The homepage, publications page, and CV use it.
 - Add new talks to the talks list. Mark a talk with `"featured": true` to show it on the homepage. The CV includes the full list.
 - Edit `templates/home.html` for the bio, research descriptions, and teaching. Edit `docs/assets/site.css` for the design.
 - Edit `templates/walking-the-manifold.html` for the gait project. The video and error plot in `docs/assets/` are derived from the course project’s existing renderings. The original course files stay in the MIT project folder.

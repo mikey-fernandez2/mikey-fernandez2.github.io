@@ -136,6 +136,10 @@ def main():
     papers = DATA["publications"]
     talks = DATA["talks"]
     cv = DATA["cv"]
+    thesis_links = {
+        paper["id"]: next(iter(paper["links"].values()))
+        for paper in papers if paper["type"] == "Theses"
+    }
     groups = {}
     for paper in papers:
         groups.setdefault(paper["type"], []).append(paper)
@@ -145,6 +149,12 @@ def main():
         "Michael (Mikey) Fernandez teaches biomechanics at Boston College and studies bionic limbs as a postdoctoral associate in MIT Media Lab’s Biomechatronics Group.",
         render(
             "home.html",
+            dissertation_url=escape(thesis_links["phd-dissertation"]),
+            dissertation_format=(
+                ' <span class="file-type">(PDF, 72 MB)</span>'
+                if thesis_links["phd-dissertation"].startswith("./") else ""
+            ),
+            masters_thesis_url=escape(thesis_links["masters-thesis"]),
             featured_papers=entries((paper_row(paper, featured=True) for paper in papers if paper.get("featured"))),
             featured_talks=entries(list_item(talk) for talk in talks if talk.get("featured")),
             press=entries(map(list_item, DATA["press"])),
