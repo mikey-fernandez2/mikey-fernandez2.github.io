@@ -97,7 +97,6 @@
     {"title": "Agonist-Antagonist Muscle Dynamics Improve Prosthetic Control following Transradial Amputation", "where": "Global Collaborative Congress on Osseointegration", "date": "November 2026", "featured": true},
     {"title": "Designing Neural Interfaces for Bionic Limb Reconstruction", "where": "XVII Symposium on Bioengineering, Porto", "date": "April 2026", "featured": true},
     {"title": "Cyborg Design: Toward Functional Limb Restoration with Neural Interfaces", "where": "MIT Media Lab Immersion, Tokyo and Bangkok", "date": "December 2025"},
-    {"title": "Neural Control of Upper Extremity Prostheses", "where": "MIT 2.004 Dynamics and Control II, guest lecture", "date": "May 2025"},
     {"title": "Learning Biophysical Models for Neural Control of Prosthetic Arms", "where": "McGovern Institute for Brain Research Annual Retreat, poster", "date": "June 2024"},
     {"title": "Clinical Insights of Reinventing Amputations", "where": "ISPO Deutschland Congress, Hanover", "date": "May 2023"}
   ],
@@ -124,6 +123,12 @@
       {"title": "Independent Activities Period Course Developer and Instructor", "where": "MIT Office of Experiential Learning", "date": "January 2023", "description": "Co-developed Noise, Perception, and Learning: Applications in AI Art and taught sessions on human–machine interfaces and how people and machines perceive the world."},
       {"title": "Graduate Teaching Assistant", "where": "MIT Mechanical Engineering", "date": "2021–2023", "description": "Taught and mentored more than 100 undergraduates across four semesters of 2.086 Numerical Computation for Mechanical Engineers and 2.004 Dynamics and Control II. Served as an assistant instructor in the 2.004 lab and wrote assignments and practice exams."},
       {"title": "Entrepreneurship Teaching Assistant", "where": "Caribbean Science Foundation, Student Program for Innovation in Science and Engineering (SPISE)", "date": "July 2021", "description": "Coached 20 Caribbean high school students as they developed business plans and prepared pitches for program directors and invited business leaders."}
+    ],
+    "Outreach and guest lectures": [
+      {"title": "Invited talk", "where": "Boston College Bioengineering Club", "date": "2026"},
+      {"title": "Neural Control of Upper Limb Prosthesis", "where": "University of Georgia Prosthetic Limb Student Group, invited talk", "date": "September 2025"},
+      {"title": "Neural Control of Upper Extremity Prostheses", "where": "MIT 2.004 Dynamics and Control II, guest lecture", "date": "May 2025", "description": "Returned to 2.004 as a guest lecturer after serving as a teaching assistant for the course."},
+      {"title": "Middle school outreach sessions", "where": "McGovern Institute for Brain Research"}
     ],
     "Engineering projects": [
       {"title": "Neural control of an upper-limb prosthesis with proprioceptive feedback", "where": "MIT", "date": "2020–2026"},

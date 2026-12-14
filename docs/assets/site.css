@@ -65,6 +65,7 @@ a:hover { text-decoration-thickness: 2px; }
 .teaching-roles .arrow-link, .project-pair .arrow-link { display: inline-block; margin-top: .5rem; font-size: .9rem; }
 .teaching-other { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .6rem 1.5rem; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .94rem; }
 .teaching-other p { max-width: 62ch; }
+.teaching-links { display: grid; gap: .3rem; }
 .research-band { background: var(--wash); border-block: 1px solid var(--line); }
 .research-band .section { padding-block: clamp(2.7rem, 5vw, 4rem); }
 .research-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; margin-top: 1.9rem; }
@@ -128,6 +129,7 @@ a:hover { text-decoration-thickness: 2px; }
 .publication-group h2, .cv-section h2 { font-size: 1.55rem; letter-spacing: -.025em; margin-bottom: .9rem; }
 .page-heading .cv-name { font-weight: 650; color: var(--ink); font-size: 1.2rem; }
 .page-heading .cv-contact { font-size: .94rem; }
+.cv-jumps { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: 1.25rem; font-size: .94rem; }
 .cv-list li { border-top: 1px solid var(--line); padding-block: .75rem; }
 .cv-list h3 { font-size: 1rem; line-height: 1.38; }
 .cv-list p { font-size: .94rem; margin-top: .24rem; }
@@ -177,6 +179,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 @page { margin: .63in; }
 @media print {
+  .cv-jumps { display: none; }
   .site-header, .site-footer, .skip-link, .print-button { display: none !important; }
   .cv { width: 100%; max-width: none; padding: 0; }
   .cv .page-heading { margin-bottom: 1rem; }
