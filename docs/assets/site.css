@@ -111,6 +111,7 @@ a:hover { text-decoration-thickness: 2px; }
 .two-columns h4 { font-size: 1rem; line-height: 1.4; margin: .25rem 0 0; }
 .two-columns .arrow-link { font-size: .93rem; display: inline-block; margin-top: .55rem; }
 .closing-photo { padding-block: clamp(2rem, 4vw, 3.5rem); }
+.closing-photo p { max-width: 42ch; margin: 0 auto 1rem; text-align: center; }
 .cat-photo { width: min(100%, 280px); margin-inline: auto; }
 .cat-photo img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 68%; }
 .cat-photo figcaption { margin-top: .55rem; text-align: center; }
